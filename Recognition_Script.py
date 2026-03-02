@@ -1,4 +1,4 @@
-#git clone 
+#git clone https://github.com/Majdawad88/Recognition_Script.git
 import cv2
 import numpy as np
 from picamera2 import Picamera2
